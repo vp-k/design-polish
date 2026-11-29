@@ -7,6 +7,13 @@ design-polish의 릴리스 기록이다. 최신 버전이 위에 온다.
 날짜는 plugin.json에 그 버전이 처음 적힌 커밋의 날짜다.
 날짜가 없는 버전은 다음 버전과 한 커밋에 묶여 plugin.json에 따로 적힌 적이 없다.
 
+## 2.8.3 — 2026-11-29
+
+릴리스 기록을 이 파일로 옮겼다.
+전에는 devncat 루트 CLAUDE.md의 플러그인 설명에 쌓여 있었다.
+설치본에도 이 파일이 들어가도록 버전을 올렸다.
+동작은 바뀌지 않았다.
+
 ## 2.8.2 — 2026-11-27
 
 v2.8.2에서 `knowledge/craft-floor.md`를 자체 문장으로 새로 써 플러그인 전체를 MIT로 맞췄다 — 규칙 ID·기본 심각도·절 번호·모드 이름·드리프트 분류 이름은 스킬이 인용하므로 유지하고, 각 행을 렌더에서 확인할 실패 조건으로 다시 썼다. `THIRD_PARTY_NOTICES.md`는 Apache 절을 지우고 `data/` 4개 파일의 출처인 ui-ux-pro-max-skill의 MIT 전문과, 아이디어·임계값 참고 및 v2.8.0 번역본에서 다시 썼다는 감사 문장만 둔다. README·failure-rules·craft-lint 주석·SKILL.md의 원문 출처 문장을 정리하고 plugin.json author를 vp-k로 맞췄다. 동작 무변경, 단위테스트 223/223(60+72+73+18, Idle·1코어).
