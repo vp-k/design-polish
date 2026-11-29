@@ -7,6 +7,17 @@ design-polish의 릴리스 기록이다. 최신 버전이 위에 온다.
 날짜는 plugin.json에 그 버전이 처음 적힌 커밋의 날짜다.
 날짜가 없는 버전은 다음 버전과 한 커밋에 묶여 plugin.json에 따로 적힌 적이 없다.
 
+## 2.8.4 — 2026-11-29
+
+plugin.json 설명을 하는 일만 남긴 요약으로 줄였다.
+설명에 버전별 요약이 쌓여 1,495자까지 늘어 있었다.
+각 버전의 자세한 기록은 이 파일의 해당 절에 있다.
+동작은 바뀌지 않았다.
+
+줄이기 전 설명은 아래에 그대로 남긴다.
+
+> Design reference-based polishing with WCAG accessibility checks. Measurement engine (real styleFit/performance), mobile a11y + touch targets, close-the-loop verification (renewal auto-captures pre-apply baseline), route auto-discovery. v2.5.0: design contract (DESIGN.md + design-decisions.json) with ratcheted token-drift lint, Korean typography rules, component state contract, numbered rule IDs. v2.6.0: keyboard-measured focus audit, contract-hashed token baseline, split penalty caps, 4-level severity, script-computed stagnation/severity rollup, shared fail-closed backup procedure, Unicode-aware BM25 search. v2.7.0: Pivot keys off blockingNewViolations (baseline-frozen debt no longer forces a renewal), per-element :focus-visible matching with unreadable-stylesheet honesty, all-timeout probes are not SERVER_DOWN, TIMEOUT-derived probe timeout, probe-skipped routes no longer fail the run (documented exit codes), stagnation.runs/window disambiguated, exported pure decision functions with 150 unit tests. v2.8.0: readability lint (DP-R001..008) and slop-pattern lint (DP-P001..004), report-only so Health Score and Pivot are unchanged; contract ruleWaivers with declared decision + reason; model-judged craft floor (DP-F: render checks, refuse list, cognitive load, surface modes) with fixed default severities. v2.8.2: craft floor rewritten in the project's own words, so the whole plugin is MIT; THIRD_PARTY_NOTICES.md carries the ui-ux-pro-max-skill MIT notice for the design data.
+
 ## 2.8.3 — 2026-11-29
 
 릴리스 기록을 이 파일로 옮겼다.
